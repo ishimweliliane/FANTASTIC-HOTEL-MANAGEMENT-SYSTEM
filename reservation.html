@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hotel Management System</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: blue;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 10px;
+}
+
+.header h2 {
+    color:white;
+    letter-spacing: 2px;
+}
+
+.nav {
+    margin-top: 10px;
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+}
+
+/* MAIN */
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+h3 {
+    margin-top: 20px;
+}
+
+/* FORM SECTIONS */
+.form-wrapper {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.box {
+    background: #ccc;
+    padding: 20px;
+    width: 45%;
+    position: relative;
+}
+
+.box-title {
+    position: absolute;
+    top: -15px;
+    left: 10px;
+    background: #3b3bb3;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+/* INPUTS */
+.form-group {
+    margin: 10px 0;
+}
+
+label {
+    display: inline-block;
+    width: 120px;
+}
+
+input {
+    padding: 5px;
+    border: none;
+    background: #e8dede;
+}
+
+/* RIGHT BOX HEADER */
+.blue-top {
+    background: #1e4fa3;
+    height: 60px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment input {
+    width: 200px;
+    height: 30px;
+}
+
+button {
+    background: #3b2bb3;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+    <h1>FANTASTIC <span style="color:orange;">HOTEL MANAGEMENT SYSTEM</span></h1>
+    
+    <div class="nav">
+        <a href="home.html">home</a>
+        <a href="about.html">about</a>
+        <a href="gallery.htnl.html">gallery</a>
+        <a href="room.html">room</a>
+        <a href="contect us.html">contact us</a>
+        <a href="reservation.html">reservation</a>
+        <a href="mision.html">mision</a>
+        
+        </div>
+
+
+<div class="container">
+    <h3>RESERVATION</h3>
+
+    <div class="form-wrapper">
+
+    
+        <div class="box">
+            <div class="box-title">pesonal information</div>
+
+            <div class="form-group">
+                <label>TITLE</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>FIRST NAME</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>LAST NAME</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>EMAIL</label>
+                <input type="email">
+            </div>
+
+            <div class="form-group">
+                <label>Nationality</label>
+                <input type="checkbox"> Rwanda
+                <input type="checkbox"> NOT
+            </div>
+
+            <div class="form-group">
+                <label>PASSPORT</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>PHONE NUMBER</label>
+                <input type="text">
+            </div>
+        </div>
+
+        
+        <div class="box">
+            <div class="blue-top"></div>
+
+            <div class="form-group">
+                <label>Bedding type</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>No of room</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>meal type</label>
+                <input type="text">
+            </div>
+
+            <div class="form-group">
+                <label>Check-in</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Check-out</label>
+                <input type="date">
+            </div>
+        </div>
+
+    </div>
+
+    
+    <div class="footer">
+        <div class="payment">
+            <label>PAYMENT MODE</label>
+            <input type="text">
+        </div>
+        <a href="home.html"button>
+        <button>SUBMIT</button></a>
+    </div>
+    <p style="background:black;color:white;padding:25px;test-align:center;">&copy;copy right FANTASTIC 2026</p><br><br> <center></center>
+</body>
+</html>

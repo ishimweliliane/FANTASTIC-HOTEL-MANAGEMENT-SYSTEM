@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#eee;
+}
+
+
+    
+
+header{
+    background: linear-gradient(90deg, blue, purple);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+}
+
+.gallery-title{
+    text-align:center;
+    margin:40px 0 20px;
+    font-size:24px;
+    letter-spacing:2px;
+}
+
+.gallery{
+    width:90%;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+}
+
+
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+    .gallery img:hover{
+        transform: scale(1.08);
+    }
+
+</style>
+
+</head>
+<body>
+
+<header>
+    
+
+     
+    <h2>FANTASTIC <span style="color:orange;"> HOTEL MANAGEMENT SYSTEM</span></h2>
+
+    <nav>
+        <a href="home.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="gallery.htnl">GALLERY</a>
+        <a href="room.html">ROOM</a>
+        <a href="contect us.html">contact us
+         <a href="reservation.html">reservation</a>
+         <a href="mision.html">mision</a>
+        
+    </nav>
+</header>
+
+<h2 class="gallery-title">OUR GALLERY</h2>
+
+<section class="gallery">
+    <img src="1.png" alt="">
+    <img src="2.png" alt="" class="big">
+    <img src="3.jpg" alt="">
+    <img src="d10.png" alt="">
+    <img src="5.png" alt="" class="big">
+    <img src="6.png" alt="">
+</section>
+<p style="background:black;color:white;padding:25px;test-align:center;">&copy;copy right FANTASTIC 2026</p><br><br> <center></center>
+</body>
+</html>
